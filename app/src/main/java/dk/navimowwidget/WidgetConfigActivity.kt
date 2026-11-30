@@ -65,10 +65,8 @@ class WidgetConfigActivity : Activity() {
         text = t; textSize = 24f; setTextColor(Color.YELLOW); setPadding(0, 36, 0, 8)
     }
 
-    private fun choice(t: String, onClick: () -> Unit) = Button(this).apply {
-        text = t; textSize = 26f; setTextColor(Color.BLACK); setBackgroundColor(Color.YELLOW)
-        layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 180)
-        setOnClickListener { onClick() }
+    private fun choice(t: String, onClick: () -> Unit) = Ui.button(this, t, Ui.YELLOW, 180).apply {
+        setOnClickListener { Fb.tap(this@WidgetConfigActivity); onClick() }
     }
 
     private fun build() {

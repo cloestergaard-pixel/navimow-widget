@@ -26,7 +26,7 @@ class HelpActivity : Activity() {
         root.addView(Button(this).apply {
             text = "LUK"; textSize = 28f; setTextColor(Color.BLACK); setBackgroundColor(Color.YELLOW)
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 190).apply { topMargin = 60 }
-            setOnClickListener { finish() }
+            setOnClickListener { Fb.tap(this@HelpActivity); finish() }
         })
         setContentView(ScrollView(this).apply { setBackgroundColor(Color.BLACK); addView(root) })
     }
