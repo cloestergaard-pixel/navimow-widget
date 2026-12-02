@@ -72,11 +72,6 @@ class NavimowWidget : AppWidgetProvider() {
 
     companion object {
         const val ACTION = "dk.navimowwidget.CMD"
-        private val COLOR_RES = intArrayOf(
-            R.drawable.btn, R.drawable.btn_cyan, R.drawable.btn_green, R.drawable.btn_orange,
-            R.drawable.btn_white, R.drawable.btn_pink, R.drawable.btn_purple,
-            R.drawable.btn_red, R.drawable.btn_blue, R.drawable.btn_lime
-        )
         private fun layoutFor(label: String): Int {
             val words = label.trim().split(Regex("\\s+")).size
             return when {
